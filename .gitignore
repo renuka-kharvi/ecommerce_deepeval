@@ -1,0 +1,13 @@
+# Environment variables & secrets
+.env
+
+# DeepEval & Pytest caches
+.deepeval/
+.pytest_cache/
+
+# Generated reports
+reports/
+
+# Python cache
+__pycache__/
+*.py[cod]
